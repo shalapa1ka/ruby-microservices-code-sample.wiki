@@ -14,4 +14,4 @@ Monolith application is divided into several microservices:
 
 ### General architecture diagram:
 
-![architecture diagram](https://github.com/DmytroHavryshGoTo/code-sample-test/blob/main/readme-images/architecture-diagram.png)
+![architecture diagram](https://github.com/gotoinc/ruby-microservices-code-sample/blob/main/readme-images/architecture-diagram.png)
